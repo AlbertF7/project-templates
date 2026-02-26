@@ -1,0 +1,7 @@
+{
+  "name": "html-minimal",
+  "type": "static-site",
+  "version": "1.0.0",
+  "description": "Minimal static site — plain HTML and CSS, no build tooling.",
+  "stack": ["HTML5", "CSS3"]
+}

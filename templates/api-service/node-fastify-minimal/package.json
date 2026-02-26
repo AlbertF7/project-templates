@@ -1,0 +1,22 @@
+{
+  "name": "PACKAGE_NAME",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "test": "node --test",
+    "lint": "tsc --noEmit",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "fastify": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4",
+    "typescript": "^5",
+    "prettier": "^3"
+  }
+}

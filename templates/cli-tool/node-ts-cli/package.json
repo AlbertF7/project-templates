@@ -1,0 +1,22 @@
+{
+  "name": "PACKAGE_NAME",
+  "version": "0.1.0",
+  "description": "PROJECT_NAME",
+  "type": "module",
+  "bin": {
+    "PACKAGE_NAME": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "test": "node --test",
+    "lint": "tsc --noEmit",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4",
+    "typescript": "^5",
+    "prettier": "^3"
+  }
+}

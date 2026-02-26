@@ -1,0 +1,7 @@
+{
+  "name": "node-ts-minimal",
+  "type": "api-service",
+  "version": "1.0.0",
+  "description": "Minimal Node.js HTTP API with TypeScript — no framework.",
+  "stack": ["Node.js 22", "TypeScript 5"]
+}

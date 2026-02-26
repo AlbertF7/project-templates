@@ -1,0 +1,7 @@
+{
+  "name": "ts-package",
+  "type": "library-package",
+  "version": "1.0.0",
+  "description": "Minimal TypeScript library package.",
+  "stack": ["Node.js 22", "TypeScript 5"]
+}

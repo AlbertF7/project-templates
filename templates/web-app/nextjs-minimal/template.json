@@ -1,0 +1,7 @@
+{
+  "name": "nextjs-minimal",
+  "type": "web-app",
+  "version": "1.0.0",
+  "description": "Minimal Next.js web application with TypeScript and the App Router.",
+  "stack": ["Node.js 22", "TypeScript 5", "Next.js 15", "React 19"]
+}

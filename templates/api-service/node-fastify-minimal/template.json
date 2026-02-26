@@ -1,0 +1,7 @@
+{
+  "name": "node-fastify-minimal",
+  "type": "api-service",
+  "version": "1.0.0",
+  "description": "Minimal Fastify REST API with TypeScript.",
+  "stack": ["Node.js 22", "TypeScript 5", "Fastify 5"]
+}

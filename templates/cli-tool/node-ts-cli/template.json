@@ -1,0 +1,7 @@
+{
+  "name": "node-ts-cli",
+  "type": "cli-tool",
+  "version": "1.0.0",
+  "description": "Minimal TypeScript CLI tool for Node.js.",
+  "stack": ["Node.js 22", "TypeScript 5"]
+}

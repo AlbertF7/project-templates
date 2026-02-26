@@ -1,0 +1,16 @@
+{
+  "name": "PACKAGE_NAME",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "build": "echo \"No build step\"",
+    "test": "node --test",
+    "lint": "echo \"No linter configured\"",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3"
+  }
+}
